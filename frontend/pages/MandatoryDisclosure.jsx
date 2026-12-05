@@ -21,7 +21,7 @@ export default function MandatoryDisclosure() {
     { sno: 6, title: 'COPY OF VALID BUILDING SAFETY CERTIFICATE AS PER THE NATIONAL BUILDING CODE', file: '/uploads/Building Safety.pdf' },
     { sno: 7, title: 'COPY OF VALID FIRE SAFETY CERTIFICATE ISSUED BY THE COMPETENT AUTHORITY', file: '/uploads/Fire Safety.pdf' },
     { sno: 8, title: 'COPY OF THE SELF CERTIFICATION SUBMITTED BY THE SCHOOL FOR AFFILIATION/UPGRADATION/EXTENSION OF AFFILIATION', file: '/uploads/LICENCE-FORM-D.pdf' },
-    { sno: 9, title: 'COPIES OF VALID WATER, HEALTH AND SANITATION CERTIFICATES', file: '/uploads/Water Safety.pdf' },
+    { sno: 9, title: 'COPIES OF VALID WATER, HEALTH AND SANITATION CERTIFICATES', file: '/uploads/Sanitary&Water.pdf' },
     { sno: 10, title: 'FEE STRUCTURE OF THE SCHOOL', file: '/uploads/Fee-Structure.pdf' },
     { sno: 11, title: 'ANNUAL ACADEMIC CALENDAR', file: '/uploads/Calendar-2023-2024.pdf' },
     { sno: 12, title: 'LIST OF SCHOOL MANAGEMENT COMMITTEE (SMC)', file: '/uploads/SMC.pdf' },
