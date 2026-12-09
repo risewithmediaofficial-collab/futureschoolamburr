@@ -1,43 +1,7 @@
 import { Link } from 'react-router-dom'
 import { DropdownPageLayout } from '../components/DropdownPageLayout'
 import heroImg from '../assets/pic-assets/banner-2026-4-1.png'
-
-const facultyTeam = [
-  { sno: 1, name: 'Mrs.VINOTHINI RAMACHANDRAN', designation: 'PRINCIPAL' },
-  { sno: 2, name: 'Mrs. DEEPA R', designation: 'Vice PRINCIPAL' },
-  { sno: 3, name: 'RAJEANUIEL J', designation: 'PGT' },
-  { sno: 4, name: 'NIRMAL KUMAR M', designation: 'PGT' },
-  { sno: 5, name: 'PRIYA K', designation: 'PGT' },
-  { sno: 6, name: 'B PRIYANDA', designation: 'PGT' },
-  { sno: 7, name: 'ANIRUDN JAYALKUMARI', designation: 'PGT' },
-  { sno: 8, name: 'DEEPAK T', designation: 'TGT' },
-  { sno: 9, name: 'HIMALLA DEVI P', designation: 'TGT' },
-  { sno: 10, name: 'SHYAMALA C', designation: 'TGT' },
-  { sno: 11, name: 'MALATHI D', designation: 'TGT' },
-  { sno: 12, name: 'KANCHINAMALA O M', designation: 'TGT' },
-  { sno: 13, name: 'ASMA TAYYEEM M S', designation: 'PRT' },
-  { sno: 14, name: 'C CHARULAKSHMI', designation: 'PRT' },
-  { sno: 15, name: 'SANIYA MAUSEAN H', designation: 'PRT' },
-  { sno: 16, name: 'AYESHA NEELLARI S', designation: 'PRT' },
-  { sno: 17, name: 'T KALAIVANI', designation: 'PRT' },
-  { sno: 18, name: 'G M PRIYANKA', designation: 'PRT' },
-  { sno: 19, name: 'JAGADESWARI H', designation: 'PRT' },
-  { sno: 20, name: 'VINILA M', designation: 'PRT' },
-  { sno: 21, name: 'KEERITHANA B', designation: 'PRT' },
-  { sno: 22, name: 'HUMERA ANJUM C', designation: 'PRT' },
-  { sno: 23, name: 'SAVITHA K', designation: 'PRT' },
-  { sno: 24, name: 'BHAVSA B', designation: 'PRT' },
-  { sno: 25, name: 'GEETHA S', designation: 'PRT' },
-  { sno: 26, name: 'BIYANA KOUSER N', designation: 'PRT' },
-  { sno: 27, name: 'BETHA V', designation: 'NIT' },
-  { sno: 28, name: 'ANU W', designation: 'NIT' },
-  { sno: 29, name: 'LAVANYA S', designation: 'NIT' },
-  { sno: 30, name: 'LAVANYA S', designation: 'NIT' },
-  { sno: 31, name: 'SHARIQUE THAHSEN H', designation: 'OTHER' },
-  { sno: 32, name: 'J MURUGAN', designation: 'PRT' },
-  { sno: 33, name: 'SATHISH E S', designation: 'PFI' },
-  { sno: 34, name: 'V KOMATHI', designation: 'ADMIN' },
-]
+import { staffMembers } from '../data/staffData'
 
 export default function Affiliations() {
   return (
@@ -124,14 +88,15 @@ export default function Affiliations() {
           <div className="overflow-x-auto bg-white rounded-2xl border border-gray-100 shadow-sm">
             <table className="w-full">
               <thead>
-                <tr className="border-b border-gray-200 bg-white border border-gray-100">
-                  <th className="px-4 md:px-6 py-4 text-left text-sm font-bold text-white">S.NO.</th>
-                  <th className="px-4 md:px-6 py-4 text-left text-sm font-bold text-white">NAME</th>
-                  <th className="px-4 md:px-6 py-4 text-left text-sm font-bold text-white">DESIGNATION</th>
+                <tr className="border-b border-gray-200 bg-gray-50">
+                  <th className="px-4 md:px-6 py-4 text-left text-xs font-bold uppercase tracking-wider text-gray-700">S.NO.</th>
+                  <th className="px-4 md:px-6 py-4 text-left text-xs font-bold uppercase tracking-wider text-gray-700">NAME</th>
+                  <th className="px-4 md:px-6 py-4 text-left text-xs font-bold uppercase tracking-wider text-gray-700">DESIGNATION</th>
+                  <th className="px-4 md:px-6 py-4 text-left text-xs font-bold uppercase tracking-wider text-gray-700">QUALIFICATION</th>
                 </tr>
               </thead>
               <tbody>
-                {facultyTeam.map((member, idx) => (
+                {staffMembers.map((member, idx) => (
                   <tr
                     key={member.sno}
                     className={`border-b border-gray-100 hover:bg-red-50/30 transition-colors duration-150 ${
@@ -145,6 +110,7 @@ export default function Affiliations() {
                         {member.designation}
                       </span>
                     </td>
+                    <td className="px-4 md:px-6 py-3 text-sm text-gray-600">{member.qualification}</td>
                   </tr>
                 ))}
               </tbody>
@@ -166,11 +132,11 @@ export default function Affiliations() {
               <span className="text-sm text-gray-600">Primary Teacher</span>
             </div>
             <div className="flex items-center gap-2">
-              <span className="px-2 py-1 rounded text-xs font-bold bg-red-100 text-red-700">NIT</span>
-              <span className="text-sm text-gray-600">Non-Teaching</span>
+              <span className="px-2 py-1 rounded text-xs font-bold bg-red-100 text-red-700">NTT</span>
+              <span className="text-sm text-gray-600">Nursery Teacher</span>
             </div>
             <div className="flex items-center gap-2">
-              <span className="px-2 py-1 rounded text-xs font-bold bg-red-100 text-red-700">PFI</span>
+              <span className="px-2 py-1 rounded text-xs font-bold bg-red-100 text-red-700">PET</span>
               <span className="text-sm text-gray-600">Physical Education</span>
             </div>
           </div>

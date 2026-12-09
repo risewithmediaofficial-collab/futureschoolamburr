@@ -13,7 +13,7 @@ export default function MandatoryDisclosure() {
   ]
 
   const disclosureItems = [
-    { sno: 1, title: 'CBSE MANDATORY PUBLIC DISCLOSURE', file: '/uploads/cbse-mandatory-disclosure.pdf' },
+    { sno: 1, title: 'CBSE MANDATORY PUBLIC DISCLOSURE', file: '/uploads/MandatoryDisclosure.pdf' },
     { sno: 2, title: 'COPIES OF AFFILIATION/UPGRADATION LETTER AND RECENT EXTENSION OF AFFILIATION, IF ANY', file: '/uploads/AFFILIATION.pdf' },
     { sno: 3, title: 'COPIES OF SOCIETIES/TRUST/COMPANY REGISTRATION/RENEWAL CERTIFICATE, AS APPLICABLE', file: '/uploads/Trust-Deed.pdf' },
     { sno: 4, title: 'COPY OF NO OBJECTION CERTIFICATE (NOC) ISSUED, IF APPLICABLE, BY THE STATE GOVT./UT', file: '/uploads/NOC.pdf' },

@@ -1,41 +1,7 @@
 import { Link } from 'react-router-dom'
 import { DropdownPageLayout } from '../components/DropdownPageLayout'
 import heroImg from '../assets/pic-assets/banner-2026-3-1.png'
-
-const instructorsTeam = [
-  { sno: 1, name: 'Mrs.VINOTHINI RAMACHANDRAN', designation: 'PRINCIPAL' },
-  { sno: 2, name: 'Mrs. DEEPA R', designation: 'VICE PRINCIPAL' },
-  { sno: 3, name: 'IMMANUEL I', designation: 'PGT' },
-  { sno: 4, name: 'NIRMAL KUMAR M', designation: 'PGT' },
-  { sno: 5, name: 'B PRIYANGA', designation: 'PGT' },
-  { sno: 6, name: 'PRIYA K', designation: 'PGT' },
-  { sno: 7, name: 'ANGELIN JAYAKUMARI', designation: 'PGT' },
-  { sno: 8, name: 'DEEPAK T', designation: 'TGT' },
-  { sno: 9, name: 'KANCHANAMALA G N', designation: 'TGT' },
-  { sno: 10, name: 'NIRMALA DEVI P', designation: 'TGT' },
-  { sno: 11, name: 'SHYAMALA C', designation: 'TGT' },
-  { sno: 12, name: 'MALATHI G', designation: 'TGT' },
-  { sno: 13, name: 'ASMA TASNEEM M S', designation: 'PRT' },
-  { sno: 14, name: 'C DHANALAKSHMI', designation: 'PRT' },
-  { sno: 15, name: 'SANIYA MUSKAN N', designation: 'PRT' },
-  { sno: 16, name: 'AYEESHA NEELURI S', designation: 'PRT' },
-  { sno: 17, name: 'T.KALAIVANI', designation: 'PRT' },
-  { sno: 18, name: 'G M PRIYANKA', designation: 'PRT' },
-  { sno: 19, name: 'JAGADESWARI N', designation: 'PRT' },
-  { sno: 20, name: 'VIMALA M', designation: 'PRT' },
-  { sno: 21, name: 'KEERTHANA B', designation: 'PRT' },
-  { sno: 22, name: 'HUMERA ANJUM C', designation: 'PRT' },
-  { sno: 23, name: 'SAVITHA K', designation: 'PRT' },
-  { sno: 24, name: 'SHAHINA B', designation: 'PRT' },
-  { sno: 25, name: 'GEETHA S', designation: 'PRT' },
-  { sno: 26, name: 'IRFANA KOUSER N', designation: 'PRT' },
-  { sno: 27, name: 'SEETHA V', designation: 'NTT' },
-  { sno: 28, name: 'ANU W', designation: 'NTT' },
-  { sno: 29, name: 'LAVANYA S', designation: 'NTT' },
-  { sno: 30, name: 'SHAGUFTHA THASEEN H', designation: 'OTHER' },
-  { sno: 31, name: 'J MURUGAN', designation: 'PET' },
-  { sno: 32, name: 'V KOMATHI', designation: 'ADMIN' },
-]
+import { staffMembers } from '../data/staffData'
 
 export default function Instructors() {
   return (
@@ -46,7 +12,7 @@ export default function Instructors() {
       subtitle="Future Senior Secondary School is proud to have a team of experienced and compassionate educators who are committed to inspiring every student to achieve their full potential."
       image={heroImg}
       highlights={[
-        { label: 'Excellence', value: '32+ highly qualified educators' },
+        { label: 'Excellence', value: '36+ highly qualified educators' },
         { label: 'Impact', value: 'Guiding students toward their future' },
       ]}
     >
@@ -66,14 +32,15 @@ export default function Instructors() {
           <div className="overflow-x-auto bg-white rounded-2xl border border-gray-100 shadow-sm">
             <table className="w-full">
               <thead>
-                <tr className="border-b border-gray-200 bg-white border border-gray-100">
-                  <th className="px-4 md:px-6 py-4 text-left text-sm font-bold text-white">S.NO.</th>
-                  <th className="px-4 md:px-6 py-4 text-left text-sm font-bold text-white">NAME</th>
-                  <th className="px-4 md:px-6 py-4 text-left text-sm font-bold text-white">DESIGNATION</th>
+                <tr className="border-b border-gray-200 bg-gray-50">
+                  <th className="px-4 md:px-6 py-4 text-left text-xs font-bold uppercase tracking-wider text-gray-700">S.NO.</th>
+                  <th className="px-4 md:px-6 py-4 text-left text-xs font-bold uppercase tracking-wider text-gray-700">NAME</th>
+                  <th className="px-4 md:px-6 py-4 text-left text-xs font-bold uppercase tracking-wider text-gray-700">DESIGNATION</th>
+                  <th className="px-4 md:px-6 py-4 text-left text-xs font-bold uppercase tracking-wider text-gray-700">QUALIFICATION</th>
                 </tr>
               </thead>
               <tbody>
-                {instructorsTeam.map((member, idx) => (
+                {staffMembers.map((member, idx) => (
                   <tr
                     key={member.sno}
                     className={`border-b border-gray-100 hover:bg-red-50/30 transition-colors duration-150 ${
@@ -87,6 +54,7 @@ export default function Instructors() {
                         {member.designation}
                       </span>
                     </td>
+                    <td className="px-4 md:px-6 py-4 text-sm text-gray-600">{member.qualification}</td>
                   </tr>
                 ))}
               </tbody>
@@ -125,7 +93,7 @@ export default function Instructors() {
           <div className="grid md:grid-cols-3 gap-8">
             <div className="text-center">
               <div className="inline-flex items-center justify-center w-16 h-16 rounded-xl bg-red-100 mb-4">
-                <span className="text-2xl font-bold text-red-600">32+</span>
+                <span className="text-2xl font-bold text-red-600">36+</span>
               </div>
               <h3 className="text-lg font-bold text-gray-900 mb-2">Dedicated Teachers</h3>
               <p className="text-sm text-gray-600">Experienced educators committed to excellence</p>
